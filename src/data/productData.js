@@ -1,0 +1,198 @@
+export const FREE_SHIPPING_THRESHOLD = 75;
+
+export const MAIN_PRODUCT = {
+  id: 'atelier-heavyweight-hoodie',
+  brand: 'ATELIER NOIR',
+  title: 'Heavyweight Studio Hoodie',
+  subtitle: '480 GSM Organic Loopback Cotton • Relaxed Boxy Fit',
+  price: 98,
+  compareAtPrice: 130,
+  rating: 4.8,
+  reviewCount: 124,
+  skuPrefix: 'AN-HWD-480',
+  highlights: [
+    '480 GSM 100% organic combed ring-spun cotton',
+    'Double-lined structured hood with zero drawstring clutter',
+    'Dropped shoulders & heavyweight 2x2 ribbed cuffs',
+    'Pre-shrunk and garment-washed for a lived-in handfeel',
+  ],
+  colors: [
+    {
+      id: 'obsidian',
+      name: 'Obsidian Black',
+      hex: '#18181B',
+      images: [
+        'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1509942774463-acf339cf87d5?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1000&q=85',
+      ],
+    },
+    {
+      id: 'ash',
+      name: 'Heather Ash',
+      hex: '#B8B7B2',
+      images: [
+        'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1509942774463-acf339cf87d5?auto=format&fit=crop&w=1000&q=85',
+      ],
+    },
+    {
+      id: 'moss',
+      name: 'Forest Moss',
+      hex: '#36453B',
+      images: [
+        'https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1509942774463-acf339cf87d5?auto=format&fit=crop&w=1000&q=85',
+      ],
+    },
+    {
+      id: 'bone',
+      name: 'Bone Cream',
+      hex: '#EAE5DC',
+      images: [
+        'https://images.unsplash.com/photo-1509942774463-acf339cf87d5?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1000&q=85',
+        'https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=1000&q=85',
+      ],
+    },
+  ],
+  sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
+  // Matrix of out-of-stock combos: `${colorId}-${size}`
+  outOfStockCombos: [
+    'obsidian-XS',
+    'obsidian-XXL',
+    'ash-XL',
+    'moss-XS',
+    'moss-S',
+    'bone-L',
+    'bone-XXL',
+  ],
+  lowStockCombos: {
+    'obsidian-M': 3,
+    'moss-M': 2,
+    'bone-M': 4,
+    'ash-S': 2,
+  },
+  description: {
+    lead: 'Engineered to be the last hoodie you ever need to replace. Knitted in Portugal from custom-milled 480 GSM organic loopback French terry, the Heavyweight Studio Hoodie balances architectural drape with breathable year-round warmth.',
+    details: [
+      { label: 'Fabric', value: '100% GOTS-certified organic ring-spun cotton (480 GSM)' },
+      { label: 'Fit', value: 'Relaxed boxy silhouette with slightly cropped rib hem' },
+      { label: 'Construction', value: 'Flatlock seams, double-layered self-fabric hood, kangaroo pocket' },
+      { label: 'Origin', value: 'Cut, sewn, and garment-dyed in Barcelos, Portugal' },
+      { label: 'Care', value: 'Machine wash cold inside-out with like colors; lay flat to dry' },
+    ],
+  },
+  sizeGuide: [
+    { size: 'XS', chest: '44"', length: '25.5"', sleeve: '23.0"', shoulder: '21.5"' },
+    { size: 'S', chest: '46"', length: '26.5"', sleeve: '23.5"', shoulder: '22.5"' },
+    { size: 'M', chest: '48"', length: '27.5"', sleeve: '24.0"', shoulder: '23.5"' },
+    { size: 'L', chest: '51"', length: '28.5"', sleeve: '24.5"', shoulder: '24.5"' },
+    { size: 'XL', chest: '54"', length: '29.5"', sleeve: '25.0"', shoulder: '25.5"' },
+    { size: 'XXL', chest: '57"', length: '30.5"', sleeve: '25.5"', shoulder: '26.5"' },
+  ],
+  shippingReturns: [
+    {
+      title: 'Complimentary Express Shipping Over $75',
+      body: 'Orders over $75 qualify for free tracked express shipping (2–4 business days). Orders under $75 ship for a flat $8 rate.',
+    },
+    {
+      title: 'Same-Day Dispatch',
+      body: 'Orders placed before 2:00 PM EST Monday–Friday ship the same day from our fulfillment studio.',
+    },
+    {
+      title: '30-Day Hassle-Free Returns & Exchanges',
+      body: 'Unworn items with original tags may be returned or exchanged for a different size or colorway within 30 days of delivery at zero restocking fee.',
+    },
+  ],
+};
+
+export const INITIAL_REVIEWS = [
+  {
+    id: 'rev-1',
+    author: 'Marcus Vance',
+    verified: true,
+    rating: 5,
+    color: 'Obsidian Black',
+    size: 'L',
+    date: '2026-11-18',
+    title: 'Substantial weight without feeling stiff',
+    body: 'The 480 GSM fabric has an incredible drape right out of the box. The double-lined hood actually stands up instead of collapsing, and the cuffs hold their shape after three washes.',
+  },
+  {
+    id: 'rev-2',
+    author: 'Elena Rostova',
+    verified: true,
+    rating: 5,
+    color: 'Bone Cream',
+    size: 'S',
+    date: '2026-11-04',
+    title: 'My daily uniform now',
+    body: 'Ordered my true size S for a slightly boxy, effortless fit. The Bone Cream shade is a rich warm off-white rather than stark hospital white. Worth every penny.',
+  },
+  {
+    id: 'rev-3',
+    author: 'Devon Takahashi',
+    verified: true,
+    rating: 4,
+    color: 'Forest Moss',
+    size: 'M',
+    date: '2026-10-21',
+    title: 'Amazing quality, runs slightly boxy',
+    body: 'Love the muted moss tone and the heavy loopback interior. If you prefer a slimmer fit, size down, otherwise stick to your normal size for the intended studio silhouette.',
+  },
+];
+
+export const RELATED_PRODUCTS = [
+  {
+    id: 'rel-sweatpant',
+    title: '480 GSM Studio Sweatpant',
+    category: 'Bottoms',
+    price: 88,
+    compareAtPrice: 110,
+    color: 'Obsidian Black',
+    image: 'https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=800&q=80',
+  },
+  {
+    id: 'rel-tee',
+    title: 'Heavy Jersey Box Tee',
+    category: 'Tops',
+    price: 48,
+    compareAtPrice: null,
+    color: 'Bone Cream',
+    image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80',
+  },
+  {
+    id: 'rel-beanie',
+    title: 'Merino Ribbed Watch Cap',
+    category: 'Accessories',
+    price: 38,
+    compareAtPrice: 45,
+    color: 'Heather Ash',
+    image: 'https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?auto=format&fit=crop&w=800&q=80',
+  },
+  {
+    id: 'rel-crewneck',
+    title: 'Loopback Studio Crewneck',
+    category: 'Fleece',
+    price: 86,
+    compareAtPrice: 115,
+    color: 'Forest Moss',
+    image: 'https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=800&q=80',
+  },
+  {
+    id: 'rel-tote',
+    title: 'Heavy Canvas Atelier Tote',
+    category: 'Accessories',
+    price: 42,
+    compareAtPrice: null,
+    color: 'Raw Ecru',
+    image: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80',
+  },
+];
